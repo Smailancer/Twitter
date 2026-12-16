@@ -6,7 +6,7 @@
     "esbuild": "^0.14.23",
     "jquery": "^3.6.0",
     "popper.js": "^1.16.1",
-    "sass": "^1.49.9"
+    "sass": "^1.109.0"
   },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds",
